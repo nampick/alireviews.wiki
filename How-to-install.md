@@ -4,7 +4,7 @@ My app just work on chrome.
 
 ## How to install
 
-**Step 1**: download export-reviews-chrome-dev-app folder
+**Step 1**: You can find my app in code tab to download
 
 **Step 2:** Install my chrome extension
 
