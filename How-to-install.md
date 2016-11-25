@@ -9,6 +9,7 @@ My app just work on chrome.
 **Step 2:** Install my chrome extension
 
 Open your browser, enter chrome://extensions/ > click developer mode > load unpacked extension > select export-reviews-chrome-dev-app folder ( if you don't need images from customer then select export-reviews-chrome-dev-app-no-image folder )
+
 ![aliexpress reviews export](http://awoocommerce.com/step1.png)
 
 **Step 3:** 
