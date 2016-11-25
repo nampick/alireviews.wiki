@@ -13,7 +13,8 @@ Open your browser, enter chrome://extensions/ > click developer mode > load unpa
 ![aliexpress reviews export](http://awoocommerce.com/step1.png)
 
 **Step 3:** 
-* Just for export-reviews-chrome-dev-app folder
+
+Just for export-reviews-chrome-dev-app folder
 
 Add script to display images reviews from customer. This script only working with reviews in tab, contact to me if you have problem with this.
 
